@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6fc;
+    color: #29243b;
+}
+
+.navbar {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7041a5;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #393047;
+}
+
+.nav-links form {
+    display: inline;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(120deg, #59358e, #9872c6);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    color: #7041a5;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.book-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ddd;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #eee8f5;
+}
+
+.book-info {
+    padding: 18px;
+}
+
+.book-info h3 {
+    color: #57347f;
+    margin: 10px 0;
+}
+
+.book-info p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.category {
+    color: #8757b5;
+    font-size: 12px;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    margin: 8px 0 18px;
+}
+
+label {
+    font-weight: bold;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+    display: inline-block;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    margin: 5px 0;
+}
+
+.btn-primary {
+    background: #7549a8;
+}
+
+.btn-secondary {
+    background: #b08bcf;
+}
+
+.btn-danger {
+    background: #d9534f;
+}
+
+.full {
+    width: 100%;
+    text-align: center;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.detail > img {
+    width: 280px;
+    height: 380px;
+    object-fit: contain;
+    background: #eee8f5;
+    border-radius: 12px;
+}
+
+.detail-info {
+    flex: 1;
+    min-width: 260px;
+}
+
+.detail-info p {
+    margin: 15px 0;
+}
+
+.reading,
+.auth-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.reading-content {
+    margin: 25px 0;
+    line-height: 2;
+    white-space: pre-line;
+    font-size: 17px;
+}
+
+.auth-card {
+    width: 90%;
+    max-width: 450px;
+    margin: 60px auto;
+}
+
+.auth-card h1 {
+    color: #7041a5;
+    margin-bottom: 15px;
+}
+
+.auth-card form {
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background: #7041a5;
+    color: white;
+}
+
+.alert {
+    padding: 15px;
+    margin: 15px auto;
+    width: 90%;
+    border-radius: 8px;
+}
+
+.success {
+    background: #d9f4df;
+    color: #206b34;
+}
+
+.error {
+    background: #ffe0e0;
+    color: #a22;
+}
+
+.error-text {
+    color: red;
+}
+
+footer {
+    background: #392253;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 60px;
+    line-height: 2;
+}
+
+@media (max-width: 900px) {
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .detail {
+        justify-content: center;
+    }
+}
